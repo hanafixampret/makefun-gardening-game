@@ -34,7 +34,7 @@ export function plotAtPoint(x, y) {
 }
 
 export function seedRowRect(i) {
-  return { x: SIDE.x + 12, y: 218 + i * 46, w: SIDE.w - 24, h: 40 };
+  return { x: SIDE.x + 12, y: 214 + i * 44, w: SIDE.w - 24, h: 40 };
 }
 
 export function buttonRects() {
@@ -306,7 +306,7 @@ function drawSidePanel(ctx, state, hover) {
     ctx.fill();
     text(ctx, crop.seedCost + ' 🪙', rc.x + rc.w - 35, rc.y + 20, 12, '#fff', 'center', true);
   });
-  const by = SIDE.y + 330;
+  const by = SIDE.y + 318;
   text(ctx, '🧺 KERANJANG PANEN', SIDE.x + 14, by, 13, '#6b4f1d', 'left', true);
   const items = CROP_ORDER.filter((id) => state.basket[id] > 0);
   const total = basketTotal(state);
