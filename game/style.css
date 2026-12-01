@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  background: #1d3315;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 12px 0;
+  box-sizing: border-box;
+}
+
+#wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+#game {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  background: #bfe8a8;
+}
+
+#game:active {
+  cursor: grabbing;
+}
+
+#help {
+  color: #dcefb8;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+#wrap:focus-within #game {
+  outline: 2px solid #7ec850;
+  outline-offset: 4px;
+}
